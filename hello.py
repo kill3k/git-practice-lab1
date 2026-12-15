@@ -1,2 +1,5 @@
-def hello():
-    print("Hello, open source community!")
+def hello(name):
+    print(f"Hello, {name}!")
+
+if __name__ == "__main__":
+    hello("open source")
