@@ -1,2 +1,2 @@
 def hello():
-    print("Hello, open source!")
+    print("Hello, open source community!")
